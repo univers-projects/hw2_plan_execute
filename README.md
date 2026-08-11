@@ -257,7 +257,7 @@ action. Це видно з `action_executed` у `artifacts/hitl_results.json`.
   risky approval step; тому approve/reject продемонстровано окремим
   детермінованим LangGraph demo на тому самому risky tool.
 
-## 11. Відповідність Критеріям TASK2
+## 11. Відповідність Критеріям завдання
 
 | Критерій | Де підтверджено |
 |---|---|
